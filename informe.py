@@ -64,7 +64,7 @@ con un ESP32 registró estos sucesos. Criterios del dispositivo:
 No inventes datos sobre el contenido del paquete ni sobre causas que los datos no respalden.
 Si algo es incierto, decilo."""
 
-PEDIDO = f"""Redactá en español un informe breve del trayecto:
+PEDIDO = f"""Redacta en español un informe breve del trayecto:
 1) resumen general, 2) eventos relevantes ordenados por gravedad, 3) qué pudo ocurrir en cada uno,
 4) limitaciones de los datos.
 
