@@ -7,4 +7,4 @@ El código caja_negra.py está escrito en MicroPython y para utilizarlo con bate
 # Paso a paso
 
 La explicación completa la podrás ver en el siguiente video de YouTube:
-https://youtu.be/
+https://youtu.be/o-Q0gPc3q6U
